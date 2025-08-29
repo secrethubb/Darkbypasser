@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BYPASSER - Professional Bypass Tools</title>
+    <meta name="description" content="Professional bypass tools for enhanced productivity and seamless workflows. Access main bypasser and second bypasser tools.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <style>
+        :root {
+            --background: hsl(0 0% 0%);
+            --foreground: hsl(0 0% 98%);
+            --card: hsl(0 0% 10%);
+            --card-foreground: hsl(0 0% 98%);
+            --primary: hsl(217 91% 60%);
+            --primary-foreground: hsl(0 0% 98%);
+            --secondary: hsl(0 0% 22%);
+            --secondary-foreground: hsl(0 0% 98%);
+            --muted: hsl(0 0% 15%);
+            --muted-foreground: hsl(0 0% 70%);
+            --accent: hsl(217 91% 60%);
+            --accent-foreground: hsl(0 0% 98%);
+            --border: hsl(0 0% 22%);
+            --ring: hsl(217 91% 60%);
+        }
+
+        body {
+            background-color: var(--background);
+            color: var(--foreground);
+            font-family: "Inter", system-ui, -apple-system, sans-serif;
+        }
+
+        .bg-background { background-color: var(--background); }
+        .text-foreground { color: var(--foreground); }
+        .bg-card { background-color: var(--card); }
+        .text-card-foreground { color: var(--card-foreground); }
+        .bg-primary { background-color: var(--primary); }
+        .text-primary { color: var(--primary); }
+        .text-primary-foreground { color: var(--primary-foreground); }
+        .bg-accent { background-color: var(--accent); }
+        .text-accent { color: var(--accent); }
+        .text-accent-foreground { color: var(--accent-foreground); }
+        .text-muted-foreground { color: var(--muted-foreground); }
+        .border-border { border-color: var(--border); }
+
+        .tool-card {
+            transition: all 0.3s ease;
+        }
+
+        .tool-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(59, 130, 246, 0.1), 0 10px 10px -5px rgba(59, 130, 246, 0.04);
+        }
+
+        .feature-item {
+            transition: color 0.2s ease;
+        }
+
+        .feature-item:hover {
+            color: var(--primary);
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(to right, var(--primary), var(--accent));
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: var(--primary-foreground);
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: hsl(217 91% 55%);
+            transform: scale(1.02);
+            box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.3);
+        }
+
+        .btn-accent {
+            background-color: var(--accent);
+            color: var(--accent-foreground);
+            transition: all 0.2s ease;
+        }
+
+        .btn-accent:hover {
+            background-color: hsl(217 91% 55%);
+            transform: scale(1.02);
+            box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.3);
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .animate-pulse {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+
+        .icon-container {
+            background-color: rgba(59, 130, 246, 0.2);
+        }
+
+        .icon-container-accent {
+            background-color: rgba(59, 130, 246, 0.2);
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-background text-foreground">
+    <!-- Header -->
+    <header class="py-8 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <h1 class="text-5xl md:text-6xl font-bold tracking-tight mb-4">
+                <span class="gradient-text">BYPASSER</span>
+            </h1>
+            <p class="text-xl text-muted-foreground max-w-2xl mx-auto">
+                Professional bypass tools for enhanced productivity and seamless workflows
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-4 pb-16">
+        <div class="max-w-6xl mx-auto">
+            <!-- Tools Section -->
+            <section class="mb-16">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-semibold mb-4 flex items-center justify-center gap-3">
+                        <i data-lucide="filter" class="w-8 h-8 text-primary"></i>
+                        BYPASSER
+                    </h2>
+                    <div class="w-24 h-1 gradient-bg mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <!-- Main Bypasser Card -->
+                    <div class="tool-card bg-card border border-border rounded-lg p-8 text-center">
+                        <div class="mb-6">
+                            <div class="w-16 h-16 icon-container rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="shield" class="w-8 h-8 text-primary"></i>
+                            </div>
+                            <h3 class="text-2xl font-semibold mb-2">MAIN BYPASSER</h3>
+                            <p class="text-muted-foreground mb-6">Primary bypass tool for all your needs</p>
+                        </div>
+
+                        <div class="mb-8">
+                            <h4 class="text-lg font-medium mb-4 flex items-center justify-center gap-2">
+                                <i data-lucide="list" class="w-5 h-5 text-accent"></i>
+                                Features
+                            </h4>
+                            <ul class="space-y-3 text-left">
+                                <li class="feature-item flex items-center gap-3">
+                                    <span class="text-accent">🎂</span>
+                                    <span>Advanced Bypass Technology</span>
+                                </li>
+                                <li class="feature-item flex items-center gap-3">
+                                    <span class="text-accent">💯</span>
+                                    <span>High Performance Processing</span>
+                                </li>
+                                <li class="feature-item flex items-center gap-3">
+                                    <span class="text-accent">🌐</span>
+                                    <span>Universal Compatibility</span>
+                                </li>
+                                <li class="feature-item flex items-center gap-3">
+                                    <span class="text-accent">⚡</span>
+                                    <span>Lightning Fast Processing</span>
+                                </li>
+                                <li class="feature-item flex items-center gap-3">
+                                    <span class="text-accent">🔃</span>
+                                    <span>Real-time Updates</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <button onclick="window.location.href='https://rbx-bypasser.vercel.app/bypass1'" 
+                                class="w-full btn-primary font-semibold py-4 px-8 rounded-lg flex items-center justify-center gap-2"
+                                data-testid="button-main-bypasser">
+                            <i data-lucide="zap" class="w-5 h-5"></i>
+                            LAUNCH
+                        </button>
+                    </div>
+
+                    <!-- Second Bypasser Card -->
+                    <div class="tool-card bg-card border border-border rounded-lg p-8 text-center">
+                        <div class="mb-6">
+                            <div class="w-16 h-16 icon-container-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="zap" class="w-8 h-8 text-accent"></i>
+                            </div>
+                            <h3 class="text-2xl font-semibold mb-2">SECOND BYPASSER</h3>
+                            <p class="text-muted-foreground mb-6">Secondary bypass solution with enhanced capabilities</p>
+                        </div>
+
+                        <div class="mb-8">
+                            <h4 class="text-lg font-medium mb-4 flex items-center justify-center gap-2">
+                                <i data-lucide="list" class="w-5 h-5 text-accent"></i>
+                                Features
+                            </h4>
+                            <ul class="space-y-3 text-left">
+                                <li class="feature-item flex items-center gap-3">
+                                    <span class="text-accent">🎂</span>
+                                    <span>Automated Processing</span>
+                                </li>
+                                <li class="feature-item flex items-center gap-3">
+                                    <span class="text-accent">💯</span>
+                                    <span>Enhanced Security</span>
+                                </li>
+                                <li class="feature-item flex items-center gap-3">
+                                    <span class="text-accent">🌐</span>
+                                    <span>Multi-platform Support</span>
+                                </li>
+                                <li class="feature-item flex items-center gap-3">
+                                    <span class="text-accent">⚡</span>
+                                    <span>Instant Deployment</span>
+                                </li>
+                                <li class="feature-item flex items-center gap-3">
+                                    <span class="text-accent">🔃</span>
+                                    <span>Continuous Optimization</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <button onclick="window.location.href='https://is.gd/fI2NG1'" 
+                                class="w-full btn-accent font-semibold py-4 px-8 rounded-lg flex items-center justify-center gap-2"
+                                data-testid="button-second-bypasser">
+                            <i data-lucide="zap" class="w-5 h-5"></i>
+                            LAUNCH
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Status Indicator -->
+            <section class="text-center">
+                <div class="inline-flex items-center gap-3 bg-card border border-border rounded-full px-6 py-3">
+                    <div class="w-3 h-3 bg-green-500 rounded-full animate-pulse" data-testid="status-indicator"></div>
+                    <span class="text-sm font-medium" data-testid="text-status">ONLINE</span>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-8 px-4 border-t border-border">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="text-muted-foreground">
+                © 2024 BYPASSER. Professional tools for enhanced productivity.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
